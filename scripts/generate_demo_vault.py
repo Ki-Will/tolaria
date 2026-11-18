@@ -19,6 +19,8 @@ import shutil
 from datetime import date, timedelta
 from pathlib import Path
 
+import utils.transport
+import utils.session
 random.seed(42)
 
 DEFAULT_VAULT = Path(__file__).resolve().parent.parent / "generated-fixtures" / "demo-vault-large"
